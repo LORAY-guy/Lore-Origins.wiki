@@ -15,8 +15,8 @@ Those are the versions of my downloaded libraries, if you're struggling to get i
     tjson: 1.4.0
     hxdiscord_rpc: 1.2.4
     hxcpp-debug-server: 1.2.4
-    flxanimate: git, to install use: haxelib git flxanimate https://github.com/Dot-Stuff/flxanimate 768740a56b26aa0c072720e0d1236b94afe68e3e
-    linc_luajit: git, to install, use: haxelib git linc_luajit https://github.com/superpowers04/linc_luajit.git
+    flxanimate: git, to install use: haxelib git flxanimate https://github.com/ShadowMario/flxanimate dev
+    linc_luajit: git, to install, use: haxelib git linc_luajit https://github.com/superpowers04/linc_luajit
 
 Optional (I believe, you should try these if you REALLY have issues) :
     
