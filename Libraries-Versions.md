@@ -23,6 +23,10 @@ Optional (I believe, you should try these if you REALLY have issues) :
     hxvlc: 2.2.1
     hxCodec: 3.0.2
 
-If you want to install a specific version of Haxe's default libraries (like Flixel for example), use haxelib set library version, here's an example: haxelib set flixel 5.5.0
+If you want to install a specific version of Haxe's default libraries (like Flixel for example), use haxelib set library version, here's an example: 
+    
+    haxelib set flixel 5.5.0
+
+---
 
 NOTE: Some of these libraries has been locally modified in the source. Keep that in mind if you have any other issues.
